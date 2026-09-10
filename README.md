@@ -10,22 +10,22 @@
 data-mining/
 ├── .gitignore
 ├── README.md
-├── personal-notes.md                     # Personal study notes & scratchpad
 ├── requirements.txt                      # Core Python dependencies
 ├── labs/                                 # Weekly lab experiments & implementations
 │   └── lab-01-data-cleaning/
 │       └── lab01_data_cleaning.ipynb
-├── notes/                                # Lecture notes, theory summaries & guides
-│   └── 01-data-preprocessing-and-cleaning.md
 ├── assignments/                          # Course assignments & problem sets
 │   └── README.md
 ├── datasets/                             # Datasets directory & documentation
 │   └── README.md
-└── projects/                             # Semester case studies & projects
-    ├── README.md
-    ├── 01-exploratory-data-analysis/
-    ├── 02-customer-segmentation-clustering/
-    └── 03-predictive-modeling/
+├── projects/                             # Semester case studies & projects
+│   ├── README.md
+│   ├── 01-exploratory-data-analysis/
+│   ├── 02-customer-segmentation-clustering/
+│   └── 03-predictive-modeling/
+└── connections-to-ai-robotics/           # Cross-disciplinary systems mappings
+    ├── sensor-data-mining-robotics.md
+    └── feature-engineering-ai-agents.md
 ```
 
 ---
@@ -38,11 +38,12 @@ data-mining/
 
 ---
 
-## 📚 Course Notes & Theory
+## 🤖 Connections to AI & Robotics
 
-| Module | Topic | Notes Link | Highlights |
-| :--- | :--- | :--- | :--- |
-| **01** | Data Preprocessing & Cleaning | [`01-data-preprocessing-and-cleaning.md`](notes/01-data-preprocessing-and-cleaning.md) | KDD process, MCAR/MAR/MNAR, Imputation methods (Mean/Median/Mode) |
+| Document | Domain | Focus Area |
+| :--- | :--- | :--- |
+| [`sensor-data-mining-robotics.md`](connections-to-ai-robotics/sensor-data-mining-robotics.md) | Robotics (ROS 2) | Telemetry mining, IMU/LiDAR anomaly detection, sensor streams |
+| [`feature-engineering-ai-agents.md`](connections-to-ai-robotics/feature-engineering-ai-agents.md) | AI & Agents | Data cleaning for embeddings, clustering for vector retrieval (RAG) |
 
 ---
 
