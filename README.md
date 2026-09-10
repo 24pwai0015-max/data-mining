@@ -10,6 +10,7 @@
 data-mining/
 ├── labs/                  # Weekly lab experiments & practical implementations
 │   └── lab-01-data-cleaning/
+├── notes/                 # Lecture notes, theory summaries & study guides
 ├── assignments/           # Course assignments and exercises
 ├── datasets/              # Sample datasets used across experiments
 ├── projects/              # Course projects and case studies
@@ -24,6 +25,14 @@ data-mining/
 | Lab | Topic | Notebook / Code | Description |
 | :--- | :--- | :--- | :--- |
 | **Lab 01** | Data Preprocessing & Cleaning | [`lab01_data_cleaning.ipynb`](labs/lab-01-data-cleaning/lab01_data_cleaning.ipynb) | DataFrame creation & missing value imputation (Mean, Median, Mode) |
+
+---
+
+## 📚 Course Notes & Theory
+
+| Module | Topic | Notes Link | Highlights |
+| :--- | :--- | :--- | :--- |
+| **01** | Data Preprocessing & Cleaning | [`01-data-preprocessing-and-cleaning.md`](notes/01-data-preprocessing-and-cleaning.md) | KDD process, MCAR/MAR/MNAR, Imputation methods (Mean/Median/Mode) |
 
 ---
 
