@@ -23,6 +23,8 @@ data-mining/
 │   ├── 01-exploratory-data-analysis/
 │   ├── 02-customer-segmentation-clustering/
 │   └── 03-predictive-modeling/
+├── personal-notes/                       # Personal study notes & revision materials
+│   └── README.md
 └── connections-to-ai-robotics/           # Cross-disciplinary systems mappings
     ├── sensor-data-mining-robotics.md
     └── feature-engineering-ai-agents.md
