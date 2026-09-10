@@ -1,6 +1,6 @@
 ﻿# Data Mining
 
-> Coursework, practical laboratory implementations, assignments, and algorithms for 5th Semester Data Mining.
+> Coursework, practical laboratory implementations, assignments, projects, and algorithms for 5th Semester Data Mining.
 
 ---
 
@@ -8,14 +8,24 @@
 
 ```text
 data-mining/
-├── labs/                  # Weekly lab experiments & practical implementations
+├── .gitignore
+├── README.md
+├── personal-notes.md                     # Personal study notes & scratchpad
+├── requirements.txt                      # Core Python dependencies
+├── labs/                                 # Weekly lab experiments & implementations
 │   └── lab-01-data-cleaning/
-├── notes/                 # Lecture notes, theory summaries & study guides
-├── assignments/           # Course assignments and exercises
-├── datasets/              # Sample datasets used across experiments
-├── projects/              # Course projects and case studies
-├── requirements.txt       # Core Python dependencies
-└── README.md
+│       └── lab01_data_cleaning.ipynb
+├── notes/                                # Lecture notes, theory summaries & guides
+│   └── 01-data-preprocessing-and-cleaning.md
+├── assignments/                          # Course assignments & problem sets
+│   └── README.md
+├── datasets/                             # Datasets directory & documentation
+│   └── README.md
+└── projects/                             # Semester case studies & projects
+    ├── README.md
+    ├── 01-exploratory-data-analysis/
+    ├── 02-customer-segmentation-clustering/
+    └── 03-predictive-modeling/
 ```
 
 ---
