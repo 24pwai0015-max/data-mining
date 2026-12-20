@@ -1,0 +1,12 @@
+Feature,Raw Std,Raw Variance,Raw Variance Share (%),Scaled Variance Share (%)
+total sulfur dioxide,33.3967,1115.3363,90.638,9.091
+free sulfur dioxide,10.4434,109.0651,8.863,9.091
+fixed acidity,1.7364,3.0149,0.245,9.091
+residual sugar,1.3518,1.8274,0.149,9.091
+alcohol,1.0817,1.17,0.095,9.091
+citric acid,0.1955,0.0382,0.003,9.091
+volatile acidity,0.183,0.0335,0.003,9.091
+sulphates,0.1706,0.0291,0.002,9.091
+pH,0.155,0.024,0.002,9.091
+chlorides,0.0494,0.0024,0.0,9.091
+density,0.0019,0.0,0.0,9.091

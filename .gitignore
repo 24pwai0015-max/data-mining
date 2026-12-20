@@ -24,3 +24,10 @@ ENV/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Course project instructions, student list & personal viva sheet (keep out of Git commits)
+projects/Project Instruction.pdf
+projects/Project list.xlsx
+projects/wine-hierarchical-clustering/VIVA_PREPARATION_GUIDE.md
+
+

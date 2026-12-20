@@ -1,0 +1,40 @@
+{
+  "audit_red": {
+    "dataset": "UCI Red Wine Quality",
+    "raw_rows": 1599,
+    "columns": 12,
+    "feature_count": 11,
+    "missing_values": 0,
+    "exact_duplicate_rows": 240,
+    "feature_only_duplicates": 240,
+    "unique_rows": 1359
+  },
+  "audit_white": {
+    "dataset": "UCI White Wine Quality",
+    "raw_rows": 4898,
+    "columns": 12,
+    "feature_count": 11,
+    "missing_values": 0,
+    "exact_duplicate_rows": 937,
+    "feature_only_duplicates": 937,
+    "unique_rows": 3961
+  },
+  "cophenetic_red": {
+    "single": 0.6907,
+    "complete": 0.5716,
+    "average": 0.7547,
+    "ward": 0.4205
+  },
+  "figures": [
+    "fig01_eda_distributions.png",
+    "fig02_eda_boxplots_outliers.png",
+    "fig03_correlation_heatmap.png",
+    "fig04_normalization_impact.png",
+    "fig05_dendrograms_three_linkages.png",
+    "fig06_dendrogram_complete_and_ward.png",
+    "fig07_metrics_across_k.png",
+    "fig08_silhouette_analysis_k3.png",
+    "fig09_pca_and_cluster_profiles.png",
+    "fig10_bonus_combined_red_white.png"
+  ]
+}

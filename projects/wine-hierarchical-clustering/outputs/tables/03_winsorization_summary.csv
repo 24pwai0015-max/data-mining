@@ -1,0 +1,12 @@
+Feature,Raw Min,1st Pct Cap,99th Pct Cap,Raw Max,Values Capped Low,Values Capped High,Skew Before,Skew After
+fixed acidity,4.6,5.2,13.242,15.9,13,14,0.941,0.805
+volatile acidity,0.12,0.2,1.0292,1.58,12,14,0.729,0.491
+citric acid,0.0,0.0,0.7042,1.0,0,14,0.313,0.264
+residual sugar,0.9,1.4,8.3,15.5,13,12,4.548,2.964
+chlorides,0.012,0.042,0.3684,0.611,12,14,5.502,4.483
+free sulfur dioxide,1.0,3.0,50.0,72.0,3,13,1.227,1.036
+total sulfur dioxide,6.0,8.0,145.84,289.0,6,14,1.54,1.148
+density,0.9901,0.9919,1.0014,1.0037,14,12,0.045,-0.004
+pH,2.74,2.94,3.7042,4.01,13,14,0.232,0.107
+sulphates,0.33,0.43,1.28,2.0,13,13,2.407,1.489
+alcohol,8.4,9.0,13.4,14.9,6,13,0.86,0.795

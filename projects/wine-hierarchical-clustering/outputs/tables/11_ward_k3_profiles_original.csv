@@ -1,0 +1,4 @@
+Cluster,Samples (n),Share (%),fixed acidity,volatile acidity,citric acid,residual sugar,chlorides,free sulfur dioxide,total sulfur dioxide,density,pH,sulphates,alcohol,quality
+1,488,35.91,7.268,0.644,0.106,2.242,0.08,11.804,33.459,0.996,3.408,0.592,10.363,5.428
+2,454,33.41,7.982,0.519,0.275,2.797,0.084,24.867,77.274,0.997,3.296,0.672,10.082,5.511
+3,417,30.68,9.888,0.407,0.464,2.555,0.102,10.909,29.319,0.997,3.21,0.722,10.895,5.974

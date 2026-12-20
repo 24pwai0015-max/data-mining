@@ -1,0 +1,5 @@
+Linkage,Cophenetic r,Silhouette (K=2),Calinski-Harabasz,Cluster Sizes,Variety Purity (%),Adjusted Rand Index (ARI)
+Single,0.4861,0.3275,3.17,"[5319, 1]",74.45,-0.0002
+Complete,0.4463,0.1731,900.54,"[3684, 1636]",87.09,0.5336
+Average,0.6877,0.3275,3.17,"[5319, 1]",74.45,-0.0002
+Ward,0.5966,0.269,1509.68,"[3889, 1431]",97.14,0.883

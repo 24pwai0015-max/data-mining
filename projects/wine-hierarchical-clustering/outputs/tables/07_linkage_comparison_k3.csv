@@ -1,0 +1,5 @@
+Linkage,Role,K,Cut Height,Cophenetic r,Silhouette,Davies-Bouldin,Calinski-Harabasz,Largest Cluster %,Smallest Cluster,Non-Trivial Clusters,Cluster Sizes
+Single,Required,3,3.286,0.6907,0.3534,0.6696,8.72,99.71,2,1,"[1355, 2, 2]"
+Complete,Required,3,10.95,0.5716,0.2236,1.854,143.64,80.35,90,3,"[1092, 177, 90]"
+Average,Required,3,6.413,0.7547,0.365,1.063,108.39,95.66,24,1,"[1300, 35, 24]"
+Ward,Benchmark,3,49.727,0.4205,0.1398,2.072,218.73,35.91,417,3,"[488, 454, 417]"
